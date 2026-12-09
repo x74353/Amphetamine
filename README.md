@@ -1,24 +1,182 @@
-# Hello 👋🏼
+<div align="center">
 
-On Apple Silcon Mac laptops, Closed-Display Mode may not work as expected after connecting or disconnecting your Mac from an external power source such as a power adapter or display with power delivery. To avoid any issues, you can install a script and configuration file that addresses the issue. 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.png">
+  <img src="assets/icon-light.png" width="128" alt="The Amphetamine app icon: an orange pill">
+</picture>
 
-I'm truely sorry for this, but Apple provides no other way. Apple thinks they know better than you do, and won't allow you to permit Amphetamine to directly install the script and configuration file needed to avoid issues with Closed-Display Mode. To get things to "just work" nowadays, you have to do it yourself it seems. 🔨💪🏼
+# Amphetamine
 
----
+### Don't sleep on this app.
 
-# How To Install Power Protect
+Keeps your Mac awake, from the menu bar. Choose a duration, or let triggers do it for you.
 
-1. <b>[Download the Power Protect script](https://raw.githubusercontent.com/x74353/Amphetamine/master/Files/PowerProtect_Script.zip)</b> and install it in the following location:<BR>
-    ```/Users/YourUserAccount/Library/Application Scripts/com.if.Amphetamine/```
+[![macOS 27+](https://img.shields.io/badge/macOS-27%2B-1c1c1e?logo=apple&logoColor=white)](#get-amphetamine-)
+[![Free](https://img.shields.io/badge/price-free%2C%20always-ff9a3c)](#privacy-)
+[![No tracking](https://img.shields.io/badge/tracking-none-34c759)](PRIVACY.md)
+[![TestFlight beta](https://img.shields.io/badge/Amphetamine%206-TestFlight%20beta-0a84ff?logo=apple&logoColor=white)](https://testflight.apple.com/join/rDcVRnge)
 
-2. <b>[Download the Power Protect configuration file](https://raw.githubusercontent.com/x74353/Amphetamine/master/Files/PowerProtect_Configuration.zip)</b> and install it in the following location:<BR>
-    ```/private/etc/sudoers.d/```
+[**Get it**](#get-amphetamine-) · [**Triggers**](#triggers-) · [**Automation**](#automation-) · [**PowerProtect**](#powerprotect-for-amphetamine-6-) · [**Privacy**](#privacy-)
 
-3. Open Terminal.app from ```/Applications/Utilities/```, then copy & paste the following command into a Terminal window:<BR>
+<br>
 
-    ```defaults write com.if.Amphetamine 'Enable Power Protect Install' -bool TRUE```
+**Looking for PowerProtect?** One click starts the download:
 
-   then press the Return key to execute the command
+[![Download PowerProtect for Amphetamine 6](https://img.shields.io/badge/Download-PowerProtect%20for%20Amphetamine%206-ff9a3c?style=for-the-badge&logo=apple&logoColor=white)](../../releases/download/powerprotect-v3.0.0-beta.1/Install-PowerProtect.pkg)
+&nbsp;
+[![Download PowerProtect for Amphetamine 5.x](https://img.shields.io/badge/Download-PowerProtect%20for%20Amphetamine%205.x-6e6e73?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg)
 
+<sub>Not sure which one? <a href="#powerprotect-for-amphetamine-6-">Here's how to tell.</a></sub>
 
+</div>
 
+<br>
+
+## What it does 💊
+
+Amphetamine stops your Mac from sleeping when you don't want it to: for a duration of your choosing, or automatically via triggers, such as during a long download, a render, a meeting, a build, or an AI agent that is hard at work. It lives in the menu bar and stays out of your way.
+
+| | |
+|:--|:--|
+| ⏱&nbsp; **Sessions** | As long as you say: a set time, until a clock time, while an app runs, while a file downloads, or until you end it. |
+| ⚡&nbsp; **Triggers** | Start and end sessions by themselves, by Wi-Fi, power, time, apps, drives, meetings and [much more](#triggers-). |
+| 🛠&nbsp; **Scripting** | AppleScript, `amphetamine://` links, Shortcuts, and scripts that run when a session starts or ends. [Details below](#automation-). |
+| 💾&nbsp; **Drive Alive** | Helps keep external and network drives from sleeping during a session. |
+| ⌨️&nbsp; **Hot keys** | Start or end a session from the keyboard, in any app. |
+| 🔒&nbsp; **System Control** | Lock the screen and move the mouse while you're away. |
+| 🧩&nbsp; **Extensions** | Optional add-ons, such as [PowerProtect](#powerprotect-for-amphetamine-6-) for Closed-Display Mode. |
+
+Amphetamine is 100% free, with no ads, no in-app purchases, no accounts to sign up for and no tracking. It has always been, and will be, free for everyone.
+
+## Get Amphetamine 🎁
+
+| | For | |
+|---|---|---|
+| **Amphetamine 6 beta** | macOS 27 or later | [**Join the TestFlight beta →**](https://testflight.apple.com/join/rDcVRnge) |
+| **Amphetamine 5** | Earlier macOS | [Mac App Store →](https://apps.apple.com/app/id937984704) |
+
+Amphetamine 6 is a ground-up rebuild for macOS 27. Bugs and wishes from beta testers are very welcome: please [open an issue](../../issues).
+
+## Triggers ⚡
+
+A trigger is a rule: *when this is true, keep my Mac awake.* Combine conditions with **All of** and **Any of** groups, and set what each trigger does to the display, the screen saver and notifications.
+
+<details>
+<summary><b>Everything a trigger can watch</b></summary>
+
+<br>
+
+| | |
+|---|---|
+| **Time** | a schedule · a meeting is on |
+| **Your Mac** | power source · battery level · Low Power Mode · number of displays · screen mirroring · idle time · CPU load · sound playing · camera or microphone in use · a Focus with the Amphetamine filter |
+| **Apps and automation** | an app is running · activity in a folder · a [signal from a script or tool](#signals-let-your-tools-decide) |
+| **Devices** | a USB device · a Bluetooth device · an audio output · a mounted drive |
+| **Network** | Wi-Fi network · IP address · VPN · DNS · network traffic · a remote session |
+
+</details>
+
+## Automation 🤖
+
+Anything that can run a script, open a link or press a Shortcuts button can drive Amphetamine.
+
+### AppleScript
+
+```applescript
+tell application "Amphetamine"
+	if not (session is active) then
+		start new session with options {duration:2, interval:hours}
+	end if
+end tell
+```
+
+Commands include `start new session`, `end session`, `session is active`, `session time remaining`, `enable Triggers` / `disable Triggers`, and `set signal`. Scripts written for Amphetamine 5 keep working.
+
+### Links
+
+```bash
+open -g "amphetamine://start?minutes=45"          # a 45 minute session
+open -g "amphetamine://end"                       # end it
+open -g "amphetamine://triggers/pause?minutes=10" # pause all triggers for 10 minutes
+```
+
+Works from Raycast, Alfred, Hammerspoon, Shortcuts' *Open URL*, or any shell. A link can only keep your Mac awake, end a session, or pause triggers.
+
+### Signals: let your tools decide
+
+A **signal** is a named on/off flag. Add a *Signal* condition to a trigger, then switch the flag from anywhere:
+
+```bash
+open -g "amphetamine://signal?name=build&state=on"
+open -g "amphetamine://signal?name=build&state=off"
+```
+
+That is how a coding agent such as Claude Code, Cursor or Codex can keep your Mac awake while it works and let it sleep when it stops. In the trigger editor, **Copy Prompt/Hook** gives you ready-made settings for each tool, or a prompt to hand to your agent. A signal that goes quiet expires on its own, so a crashed tool can't keep your Mac up all night.
+
+### Scripts that run when a session starts or ends
+
+Put an AppleScript or shell script in `~/Library/Application Scripts/com.if.Amphetamine/`, switch it on under **Settings → Extensions → Hookaffeine**, and Amphetamine calls it at the start and end of every session:
+
+```applescript
+on sessionStarted(info)
+	do shell script "logger -t Amphetamine 'started by " & (startedBy of info) & "'"
+end sessionStarted
+
+on sessionEnded(info)
+	do shell script "logger -t Amphetamine 'ended: " & (endReason of info) & "'"
+end sessionEnded
+```
+
+The `info` record has the event, who started it (`manual`, `trigger`, `app` …), the trigger's name, the planned length and why it ended.
+
+### Shortcuts, Spotlight and Siri
+
+Amphetamine's actions are available as Shortcuts actions, so they work in Spotlight and with Siri too.
+
+## PowerProtect for Amphetamine 6 🔌
+
+PowerProtect is an optional installer for **Closed-Display Mode**. Without it, a MacBook with the lid closed can fall asleep a few seconds after power is connected. PowerProtect adds a small background service that runs as an administrator and stops that from happening.
+
+### Which one do I need?
+
+| If you use | Download |
+|---|---|
+| **Amphetamine 6** on macOS 27 or later | [**PowerProtect for Amphetamine 6 (beta)**](../../releases/download/powerprotect-v3.0.0-beta.1/Install-PowerProtect.pkg) · [release notes](../../releases/tag/powerprotect-v3.0.0-beta.1) |
+| **Amphetamine 5** on an earlier macOS | [**PowerProtect for Amphetamine 5.x**](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg) · [install guide](https://x74353.github.io/Amphetamine-Power-Protect/) |
+
+### How to install the Amphetamine 6 version
+
+1. Click the download link above. The file `Install-PowerProtect.pkg` lands in your **Downloads** folder.
+2. Open it and follow the steps. You'll approve with Touch ID or your Mac password.
+3. If a Closed-Display Mode session is running, end it and start a new one.
+
+It runs as an administrator, so skim the [release notes](../../releases/tag/powerprotect-v3.0.0-beta.1) first: they say exactly what it installs and how to remove it.
+
+## Amphetamine 5.x and PowerProtect for Amphetamine 5.x 🕰
+
+Can't move to macOS 27? Amphetamine 5.x and its PowerProtect installer keep working as before. [**Download PowerProtect for Amphetamine 5.x**](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg), then follow the [install guide](https://x74353.github.io/Amphetamine-Power-Protect/).
+
+## Privacy 🥸
+
+Amphetamine collects nothing, sends nothing and shares nothing. Everything it knows stays on your Mac. [Read the privacy policy](PRIVACY.md).
+
+## License 📜
+
+Amphetamine is a gift: free to use, and free to fork, fix and evolve.
+
+- **Amphetamine 6 and PowerProtect for Amphetamine 6** are licensed under the [GNU General Public License](LICENSE), version 3 or (at your option) any later version. Anyone may use, change and share the code, and anything built from it must stay free and open under the same license.
+- **The Amphetamine name and icon** are not part of that license. A fork needs its own name and icon: see [TRADEMARKS.md](TRADEMARKS.md).
+- **PowerProtect for Amphetamine 5.x** is open source under the [MIT license](https://github.com/x74353/Amphetamine-Power-Protect/blob/main/LICENSE). That doesn't change, and copies already shared stay MIT.
+
+## Help and feedback 💬
+
+- 🧪 **Beta testers:** please send feedback and bug reports from TestFlight when you can (**Send Beta Feedback** in the TestFlight app). It includes your macOS version and crash details.
+- 🐛 **Bugs and ideas:** [open an issue](../../issues). Please say which macOS and which Amphetamine version you use. Issues are welcome from everyone.
+- 🤝 **Contributing:** see [CONTRIBUTING.md](CONTRIBUTING.md) and the short [Contributor License Agreement](CLA.md).
+- 🔭 **Source:** the source for Amphetamine 6 and PowerProtect for Amphetamine 6 is planned to be published here, under the GPL.
+
+<div align="center">
+
+<sub>Made by <a href="https://github.com/x74353">William Gustafson</a> · © 2026 William Gustafson. Licensed under the <a href="LICENSE">GPL</a>; the name and icon are covered by <a href="TRADEMARKS.md">TRADEMARKS.md</a>.</sub>
+
+</div>
