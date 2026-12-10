@@ -2,6 +2,8 @@
 
 Amphetamine is free software, and the code is yours to fork, fix and evolve under the [GNU General Public License](LICENSE). The **name** and the **icon** are not part of that gift. They tell people which app is the real one, so they stay with the project.
 
+Amphetamine™ and PowerProtect are my trademarks, and I've applied to register Amphetamine in the US.
+
 This applies to the names **Amphetamine** and **PowerProtect**, the orange pill icon, and anything confusingly similar to them. (The files in `assets/` are covered by this page, not by the GPL.)
 
 ## You are welcome to
