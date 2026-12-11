@@ -22,7 +22,7 @@ Keeps your Mac awake, from the menu bar. Choose a duration, or let triggers do i
 
 **Looking for PowerProtect?** One click starts the download:
 
-[![Download PowerProtect for Amphetamine 6](https://img.shields.io/badge/Download-PowerProtect%20for%20Amphetamine%206-ff9a3c?style=for-the-badge&logo=apple&logoColor=white)](../../releases/download/powerprotect-v3.0.0-beta.1/Install-PowerProtect.pkg)
+[![Download PowerProtect for Amphetamine 6](https://img.shields.io/badge/Download-PowerProtect%20for%20Amphetamine%206-ff9a3c?style=for-the-badge&logo=apple&logoColor=white)](../../releases/download/powerprotect-v3.0.0-beta.2/Install-PowerProtect.pkg)
 &nbsp;
 [![Download PowerProtect for Amphetamine 5.x](https://img.shields.io/badge/Download-PowerProtect%20for%20Amphetamine%205.x-6e6e73?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg)
 
@@ -141,7 +141,7 @@ PowerProtect is an optional installer for **Closed-Display Mode**. Without it, a
 
 | If you use | Download |
 |---|---|
-| **Amphetamine 6** on macOS 27 or later | [**PowerProtect for Amphetamine 6 (beta)**](../../releases/download/powerprotect-v3.0.0-beta.1/Install-PowerProtect.pkg) · [release notes](../../releases/tag/powerprotect-v3.0.0-beta.1) |
+| **Amphetamine 6** on macOS 27 or later | [**PowerProtect for Amphetamine 6 (beta)**](../../releases/download/powerprotect-v3.0.0-beta.2/Install-PowerProtect.pkg) · [release notes](../../releases/tag/powerprotect-v3.0.0-beta.2) |
 | **Amphetamine 5** on an earlier macOS | [**PowerProtect for Amphetamine 5.x**](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg) · [install guide](https://x74353.github.io/Amphetamine-Power-Protect/) |
 
 ### How to install the Amphetamine 6 version
@@ -150,7 +150,7 @@ PowerProtect is an optional installer for **Closed-Display Mode**. Without it, a
 2. Open it and follow the steps. You'll approve with Touch ID or your Mac password.
 3. If a Closed-Display Mode session is running, end it and start a new one.
 
-It runs as an administrator, so skim the [release notes](../../releases/tag/powerprotect-v3.0.0-beta.1) first: they say exactly what it installs and how to remove it.
+It runs as an administrator, so skim the [release notes](../../releases/tag/powerprotect-v3.0.0-beta.2) first: they say exactly what it installs and how to remove it.
 
 ## Amphetamine 5.x and PowerProtect for Amphetamine 5.x 🕰
 
