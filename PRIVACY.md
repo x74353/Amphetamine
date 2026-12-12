@@ -1,6 +1,6 @@
 # Amphetamine Privacy Policy
 
-Last updated: December 7, 2026
+Last updated: December 12, 2026
 
 **Amphetamine does not collect, send or share any data. Everything it knows stays on your Mac.**
 
@@ -31,6 +31,7 @@ Amphetamine reads some things on your Mac only so that a feature you turned on c
 | Network connections | Only the port number and state of the connections your Mac has open (is something connected to port 22, is something listening), for the trigger that watches a port. Amphetamine does not see which app or person is behind a connection, the other computer's address, or anything that is sent. |
 | Folders you choose | Only when the files in a folder you picked last changed (their sizes, counts and dates), for the trigger that watches a folder. Amphetamine never opens or reads a file, and it can look only at the folders you chose with the system's open panel. |
 | Running apps and processes | Their names, so a trigger or the screen saver can tell whether one is running. |
+| Battery, Low Power Mode and temperature | Whether the battery is low, Low Power Mode is on, or the Mac has reached the heat level you chose, only so Amphetamine can end a session or hold triggers when you have asked it to. Nothing is saved or sent. |
 | Power requests | Which apps are asking your Mac not to sleep, to answer "What's Keeping My Mac Awake?". The list is shown to you and stays on your Mac. |
 | Accessibility | Only to carry out features you turn on that act for you: moving the mouse and locking the screen. It does not read what is on your screen. |
 | Notifications | To show banners on your Mac. |
@@ -39,11 +40,13 @@ Amphetamine reads some things on your Mac only so that a feature you turned on c
 ## Things you do yourself
 
 - **Hookaffeine scripts.** A script you put in the scripts folder runs on your Mac with the access any script has. What it does is up to you. Amphetamine does not send your scripts or their results anywhere.
+- **Input scripts.** A script with a manifest runs every few seconds, only while a trigger you made uses it. Amphetamine reads the first line it prints (on or off) to start or end a session, and keeps nothing else.
+- **Hooks for coding tools.** Copy Prompt/Hook puts text on your clipboard. Amphetamine never edits another tool's settings. The helper script you or your agent save only opens links to Amphetamine on your Mac (`amphetamine://signal?...`); nothing is sent over the network.
 - **Copy Report.** In Help, What's Keeping My Mac Awake? can copy a plain-text report to your clipboard (the version, macOS version, and what is holding your Mac awake). It goes nowhere unless you paste it. If you post it in a support request on GitHub, it is public there and GitHub's own policy applies to it.
 
 ## PowerProtect (optional)
 
-PowerProtect is a separate, optional download that Closed-Display Mode can use. It runs on your Mac and makes no network connections. It changes the system's sleep setting while a session needs it, and puts it back afterwards.
+PowerProtect is a separate, optional download that Closed-Display Mode can use. It runs on your Mac and makes no network connections. It changes the system's sleep setting while a session needs it, and puts it back afterwards. Amphetamine reads PowerProtect's version number on your Mac to tell you when an update matters; it does not check online.
 
 ## The Mac App Store
 
