@@ -90,9 +90,9 @@ Store; `caffeinate` is already on every Mac.
 2. **Amphetamine 6** is a ground-up rebuild for macOS 27, in [beta on TestFlight](https://testflight.apple.com/join/rDcVRnge).
    **Amphetamine 5** (version 5.3.2) is on the [Mac App Store](https://apps.apple.com/app/id937984704) for macOS 10.13 and later, and
    already has triggers, closed-display mode, Drive Alive and AppleScript. The rest of this page describes Amphetamine 6.
-3. Closed-Display Mode works on battery and on power, with no password and no helper, inside the App Store's sandbox. The optional
-   [PowerProtect](README.md#powerprotect-for-amphetamine-6-) extension adds a safety net for the moment a MacBook is plugged in with its
-   lid already closed.
+3. Closed-Display Mode works on its own, on battery and on power, with no password, inside the App Store's sandbox. One case needs the
+   optional [PowerProtect](README.md#powerprotect-for-amphetamine-6-) helper, installed once with your password: connecting power while
+   the lid is already closed, which otherwise lets the Mac sleep a few seconds later.
 4. Keepresso changes the whole Mac's power settings, so it asks for an administrator password each time, or once to install a helper.
 5. Ready-made hooks for Claude Code, Cursor and Codex, and a signal any other tool can use. See [AI agents](#built-for-automation-and-ai-agents).
 6. Through its links from a terminal or a script, for example `open -g "amphetamine://start?minutes=60"`. Amphetamine also takes AppleScript
@@ -128,7 +128,7 @@ A long feature list is only a burden if the features run whether you use them or
   exist until an enabled trigger needs them.
 - **Amphetamine waits for macOS to say something changed** (power, apps, displays, drives, Wi-Fi, USB, the lid) instead of asking over
   and over. During a timed session it uses about 0.1% CPU.
-- **It runs no helper programs** to read the Mac's state; everything is read directly.
+- **It reads the Mac's state directly,** without starting other programs to do it.
 
 I haven't measured the other apps, so I don't quote numbers for them. Their designs differ: Keepresso, for example, re-checks its state
 once a second for as long as it runs ([`SessionTicker.swift`](https://github.com/gyorgysh/keepresso/blob/main/Sources/Keepresso/SessionTicker.swift)),
@@ -153,12 +153,17 @@ Mode, show its own menu bar symbol, and do something when it ends (sleep, lock, 
 Several apps here offer one automatic rule, or hand the job to Shortcuts. Shortcuts is a fine tool, but every rule becomes a pair of
 automations to build and keep in step (one to start, one to stop), with no priorities and no per-rule session options.
 
-### Closed lid, from the App Store
+### Closed lid, inside the sandbox
 
 Keeping a MacBook awake with the lid closed and no external display is the feature people ask for most, and the hardest to get right.
-Lungo's FAQ explains it isn't allowed for App Store apps; KeepingYouAwake, Theine and Jolt of Caffeine don't offer it; Keepresso needs your
-administrator password or an installed helper, because it changes the Mac's power settings for the whole system. Amphetamine does it
-inside the App Store's sandbox, on battery or on power, with its own battery limit and, if you want one, a warning tone while the lid is closed (a reminder that the Mac is awake in a bag).
+Lungo's FAQ explains it isn't allowed for App Store apps; KeepingYouAwake, Theine and Jolt of Caffeine don't offer it; Keepresso asks for
+your administrator password each time, or installs a helper, because it changes the Mac's power settings for the whole system.
+
+Amphetamine's Closed-Display Mode works inside the App Store's sandbox, with no password, on battery or on power, with its own battery
+limit and, if you want one, a warning tone while the lid is closed (a reminder that the Mac is awake in a bag). One case it can't cover
+alone: connecting power while the lid is already closed, when macOS can still put the Mac to sleep a few seconds later. For that, the
+optional [PowerProtect](README.md#powerprotect-for-amphetamine-6-) helper, installed once with your password, keeps the Mac awake. It acts
+only while Amphetamine asks it to, and undoes its change if Amphetamine quits or crashes.
 
 ### Built for automation and AI agents
 

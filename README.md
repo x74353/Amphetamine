@@ -51,7 +51,7 @@ times and rated 4.8 out of 5, and Amphetamine 6 rebuilds it from the ground up. 
 
 - **Simple by default.** Click the icon, pick a duration, done. Everything else stays out of sight, and costs nothing, until you turn it on.
 - **Smarter than on and off.** 25 kinds of trigger condition, combined however you like, so the Mac stays awake exactly when it should.
-- **Closed lid, no password.** Keep a MacBook awake with the lid closed, on battery or on power, with no password or helper.
+- **Closed lid.** Keep a MacBook awake with the lid closed, on battery or on power, with no password. The optional [PowerProtect](#powerprotect-for-amphetamine-6-) helper also covers plugging in with the lid already closed.
 - **Yours to shape.** Menu bar icons, the time-left display, a symbol for each trigger, and its sounds: built in, from macOS or your own.
 - **Help built in.** More than 40 questions answered in the app, and a help button on every trigger condition.
 - **Free, always.** No ads, no in-app purchases, no accounts, no tracking.
