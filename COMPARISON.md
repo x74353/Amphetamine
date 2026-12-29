@@ -50,7 +50,7 @@ The best-known alternatives first, then other keep-awake menu bar apps, in short
 | **What keeps it awake** | ✓ | ✓ | – | – | – |
 | **Keeps drives awake** | ✓ | ✓ | – | – | – |
 | **Help in the app** | ✓ [7] | Setup guides | – | – | man page |
-| **Menu bar look** | ✓ Icons, text, per trigger [10] | Text, menu layout | Custom icons | – | – |
+| **Look and sound** | ✓ Icons, text, sounds [10] | Text, menu layout | Custom icons | – | – |
 | **Languages** | English [8] | 15 | 22 | – | – |
 
 ### Amphetamine and other keep-awake apps
@@ -75,7 +75,7 @@ The best-known alternatives first, then other keep-awake menu bar apps, in short
 | **Shortcuts** | ✓ | – | ✓ | ✓ | – |
 | **Command line** | Links [6] | – | – | ✓ | – |
 | **Battery limit** | ✓ | – | – | – | ✓ |
-| **Menu bar look** | ✓ [10] | – | Icon color | Icon color | Icon choice |
+| **Look and sound** | ✓ [10] | – | Icon color | Icon color | Icon choice |
 | **Languages** | English [8] | 12+ | – | 27 | – |
 
 Where to get them: Amphetamine from the [Mac App Store](https://apps.apple.com/app/id937984704) (version 5) or
@@ -103,7 +103,7 @@ Store; `caffeinate` is already on every Mac.
 8. The Amphetamine 6 beta is in English for now; translations are on the way. Amphetamine 5 has 10 languages.
 9. Caffeinated doesn't publish how its closed-lid option works, or whether it needs a charger or a display.
 10. Four families of menu bar icons, or your own images or any SF Symbol; the time left in the menu bar in eight styles; status
-    emoji; a menu bar symbol for each trigger. See [Make it yours](#make-it-yours). Keepresso instead lets you rearrange and resize its
+    emoji; a menu bar symbol for each trigger; your choice of start, end and extend sounds. See [Make it yours](#make-it-yours). Keepresso instead lets you rearrange and resize its
     menu in detail.
 
 ## Why Amphetamine
@@ -182,8 +182,12 @@ Amphetamine fits your menu bar, not the other way round. Pick the icon from four
 moon and sun or a cup, the legacy drawings, or your own two images or any SF Symbol), choose a filled icon while it's idle, or dim it.
 Show the time left next to the icon in one of eight styles (numbers or letters, with or without seconds, fixed width or compact,
 leaving out hours that read zero) and at the size you like. Give each trigger its own menu bar symbol, so a glance tells you which one is keeping the Mac awake. Add
-status emoji, choose the sounds for starting, ending and extending a session (or your own), and decide what a left or a right click
-does.
+status emoji, and decide what a left or a right click does.
+
+It can sound the way you like, too. Pick a sound for starting, ending and extending a session from the ten that come with Amphetamine
+(two owls, a coffee pour, a spoon and cup, a heartbeat and more), the macOS sounds, or your own files (WAV, MP3, AIFF, M4A, AAC or CAF).
+Sounds play even with notifications off, for automatic sessions only or for yours as well, and each trigger can play them or stay
+quiet. Closed-Display Mode has a warning tone of its own, with a repeat and a volume you choose.
 
 ### Help built in
 
