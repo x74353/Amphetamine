@@ -1,11 +1,11 @@
 # How Amphetamine compares
 
 Every app on this page keeps a Mac awake. They differ in what else they do, what it costs, and what you have to give up to get it.
-This page sets the facts side by side, then explains where we think Amphetamine is the better choice, and where another tool may suit
+This page sets the facts side by side, then explains where I think Amphetamine is the better choice, and where another tool may suit
 you better.
 
 **Facts checked on 29 December 2026** from each maker's own website, App Store listing, GitHub repository or documentation (linked
-below). Apps change; if something here is out of date, please [open an issue](../../issues) and we'll fix it.
+below). Apps change; if something here is out of date, please [open an issue](../../issues) and I'll fix it.
 
 [**At a glance**](#at-a-glance) · [**Why Amphetamine**](#why-amphetamine) · [**Recognition**](#recognition) · [**App by app**](#app-by-app) · [**When another tool fits better**](#when-another-tool-fits-better) · [**Sources**](#sources)
 
@@ -69,7 +69,7 @@ A long feature list is only a burden if the features run whether you use them or
   and over. During a timed session it uses about 0.1% CPU.
 - **It runs no helper programs** to read the Mac's state; everything is read directly.
 
-We haven't measured the other apps, so we don't quote numbers for them. Their designs differ: Keepresso, for example, re-checks its state
+I haven't measured the other apps, so I don't quote numbers for them. Their designs differ: Keepresso, for example, re-checks its state
 once a second for as long as it runs ([`SessionTicker.swift`](https://github.com/gyorgysh/keepresso/blob/main/Sources/Keepresso/SessionTicker.swift)),
 and starts the `ps` command every few seconds while a process or AI agent rule is in use.
 
@@ -125,7 +125,7 @@ export and import of triggers. Nothing collected, nothing sent: see the [privacy
 
 Amphetamine has been on the Mac App Store since November 2014:
 
-- **More than 7.4 million downloads** from the Mac App Store since November 2014 (our App Store Connect figures, December 2026).
+- **More than 7.4 million downloads** from the Mac App Store since November 2014 (my App Store Connect figures, December 2026).
 - **Rated 4.8 out of 5** from about 3,300 ratings, as the Mac App Store app shows it (December 2026; the App Store's web page shows no
   rating summary, so open the listing in the App Store app). ([Mac App Store](https://apps.apple.com/app/id937984704))
 - **Featured by Apple** in a Mac App Store story, "Customize Your Mac's Sleep Settings": "Amphetamine gives you granular control."
@@ -172,11 +172,11 @@ hour, `-w <pid>` while a process runs. Nothing to install and perfect in a scrip
 (`-s` works on power only).
 
 **All-in-one menu bar toolkits.** Vorssaint, OnlySwitch and One Switch each include a keep-awake switch among many other tools. If you
-already use one, its switch may be all you need; they aren't dedicated keep-awake apps, so we don't compare them row by row.
+already use one, its switch may be all you need; they aren't dedicated keep-awake apps, so I don't compare them row by row.
 
 ## When another tool fits better
 
-We'd rather you pick the right tool than the one on this page.
+I'd rather you pick the right tool than the one on this page.
 
 - **You're on a Mac that can't run macOS 27.** Amphetamine 6 needs macOS 27. [Amphetamine 5](https://apps.apple.com/app/id937984704)
   still runs on macOS 10.13 and later, with triggers and closed-display mode, but it won't get Amphetamine 6's new features. Keepresso
@@ -191,14 +191,14 @@ We'd rather you pick the right tool than the one on this page.
   KeepingYouAwake and Caffeine are open source now.
 
 For everyone else, from "keep it awake for an hour" to "stay awake while my agent works, but only on power and Wi-Fi at the office",
-we think Amphetamine is the best keep-awake app on the Mac, and it costs nothing. [Get it here](README.md#get-amphetamine-).
+I think Amphetamine is the best keep-awake app on the Mac, and it costs nothing. [Get it here](README.md#get-amphetamine-).
 
 ## Sources
 
 All checked on 29 December 2026.
 
 - Amphetamine: this repository's [README](README.md); [App Store listing](https://apps.apple.com/app/id937984704) (version 5.3.2, macOS
-  10.13 or later, 10 languages). Resource figures are our own measurements of Amphetamine 6 (Instruments and `powermetrics`).
+  10.13 or later, 10 languages). Resource figures are my own measurements of Amphetamine 6 (Instruments and `powermetrics`).
   Downloads: App Store Connect, Sales and Trends, lifetime units, 29 December 2026. Rating: as the Mac App Store app shows it, 29 December 2026. Recognition: [App Store story](https://apps.apple.com/us/story/id1470456860), [Macworld](https://www.macworld.com/article/548594/amphetamine-review.html),
   [Product Hunt](https://www.producthunt.com/products/amphetamine/awards), [jonbrown.org](https://jonbrown.org/blog/amphetamine-review-and-walkthrough/).
 - Keepresso: [keepresso.com](https://keepresso.com), [GitHub](https://github.com/gyorgysh/keepresso) (README, releases, source).
