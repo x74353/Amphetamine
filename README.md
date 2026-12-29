@@ -21,7 +21,7 @@
 
 <br>
 
-[**Triggers**](#triggers-) · [**Automation**](#automation-) · [**PowerProtect**](#powerprotect-for-amphetamine-6-) · [**Privacy**](#privacy-)
+[**Triggers**](#triggers-) · [**Automation**](#automation-) · [**PowerProtect**](#powerprotect-for-amphetamine-6-) · [**Privacy**](#privacy-) · [**Compare**](COMPARISON.md)
 
 </div>
 
