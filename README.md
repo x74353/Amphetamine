@@ -44,6 +44,20 @@ Amphetamine stops your Mac from sleeping when you don't want it to: for a durati
 
 Amphetamine is 100% free, with no ads, no in-app purchases, no accounts to sign up for and no tracking. It has always been, and will be, free for everyone. If it earns a place in your menu bar, you can [say thanks with a coffee](#say-thanks-).
 
+## Why Amphetamine? 🏆
+
+I think Amphetamine is the best keep-awake app for the Mac. It has been on the Mac App Store since 2014, downloaded more than 7.4 million
+times and rated 4.8 out of 5, and Amphetamine 6 rebuilds it from the ground up. In short:
+
+- **Simple by default.** Click the icon, pick a duration, done. Everything else stays out of sight, and costs nothing, until you turn it on.
+- **Smarter than on and off.** 25 kinds of trigger condition, combined however you like, so the Mac stays awake exactly when it should.
+- **Closed lid, no password.** Keep a MacBook awake with the lid closed, on battery or on power, with no password or helper.
+- **Yours to shape.** Menu bar icons, the time-left display, a symbol for each trigger, sounds and more.
+- **Help built in.** More than 40 questions answered in the app, and a help button on every trigger condition.
+- **Free, always.** No ads, no in-app purchases, no accounts, no tracking.
+
+How does it stack up against Keepresso, KeepingYouAwake, Lungo, `caffeinate` and the rest? [**See the full comparison →**](COMPARISON.md)
+
 ## Get Amphetamine 🎁
 
 | | For | |

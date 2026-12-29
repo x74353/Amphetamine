@@ -50,6 +50,7 @@ The best-known alternatives first, then other keep-awake menu bar apps, in short
 | **What keeps it awake** | ✓ | ✓ | – | – | – |
 | **Keeps drives awake** | ✓ | ✓ | – | – | – |
 | **Help in the app** | ✓ [7] | Setup guides | – | – | man page |
+| **Menu bar look** | ✓ Icons, text, per trigger [10] | Text, menu layout | Custom icons | – | – |
 | **Languages** | English [8] | 15 | 22 | – | – |
 
 ### Amphetamine and other keep-awake apps
@@ -74,6 +75,7 @@ The best-known alternatives first, then other keep-awake menu bar apps, in short
 | **Shortcuts** | ✓ | – | ✓ | ✓ | – |
 | **Command line** | Links [6] | – | – | ✓ | – |
 | **Battery limit** | ✓ | – | – | – | ✓ |
+| **Menu bar look** | ✓ [10] | – | Icon color | Icon color | Icon choice |
 | **Languages** | English [8] | 12+ | – | 27 | – |
 
 Where to get them: Amphetamine from the [Mac App Store](https://apps.apple.com/app/id937984704) (version 5) or
@@ -100,6 +102,9 @@ Store; `caffeinate` is already on every Mac.
    and Lungo have a README or an FAQ page on the web.
 8. The Amphetamine 6 beta is in English for now; translations are on the way. Amphetamine 5 has 10 languages.
 9. Caffeinated doesn't publish how its closed-lid option works, or whether it needs a charger or a display.
+10. Four families of menu bar icons, or your own images or any SF Symbol; the time left in the menu bar in eight styles; status
+    emoji; a menu bar symbol for each trigger. See [Make it yours](#make-it-yours). Keepresso instead lets you rearrange and resize its
+    menu in detail.
 
 ## Why Amphetamine
 
@@ -170,6 +175,15 @@ inside the App Store's sandbox, on battery or on power, with its own battery lim
 Amphetamine ends a session before the battery runs flat (it asks first, and ends on its own if you're away), ends it at once if the Mac
 gets too hot, and can stand down in Low Power Mode. A safety end is always announced and never runs a sleep or lock action you didn't
 expect.
+
+### Make it yours
+
+Amphetamine fits your menu bar, not the other way round. Pick the icon from four families (the classic pill, modern symbols such as a
+moon and sun or a cup, the legacy drawings, or your own two images or any SF Symbol), choose a filled icon while it's idle, or dim it.
+Show the time left next to the icon in one of eight styles (numbers or letters, with or without seconds, fixed width or compact,
+leaving out hours that read zero) and at the size you like. Give each trigger its own menu bar symbol, so a glance tells you which one is keeping the Mac awake. Add
+status emoji, choose the sounds for starting, ending and extending a session (or your own), and decide what a left or a right click
+does.
 
 ### Help built in
 
