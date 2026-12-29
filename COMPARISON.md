@@ -7,43 +7,80 @@ you better.
 **Facts checked on 29 December 2026** from each maker's own website, App Store listing, GitHub repository or documentation (linked
 below). Apps change; if something here is out of date, please [open an issue](../../issues) and I'll fix it.
 
-[**At a glance**](#at-a-glance) · [**Why Amphetamine**](#why-amphetamine) · [**Recognition**](#recognition) · [**App by app**](#app-by-app) · [**When another tool fits better**](#when-another-tool-fits-better) · [**Sources**](#sources)
+[**At a glance**](#at-a-glance) · [**Why Amphetamine**](#why-amphetamine) · [**Help built in**](#help-built-in) · [**Recognition**](#recognition) · [**App by app**](#app-by-app) · [**When another tool fits better**](#when-another-tool-fits-better) · [**Sources**](#sources)
 
 ## At a glance
 
-| | **Amphetamine** | Keepresso | KeepingYouAwake | Lungo | Caffeine | Theine | Caffeinated | Jolt of Caffeine | `caffeinate` |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Price** | Free, no in-app purchases | Free | Free (MIT) | $4 | Free | $8.99 | $3.99 | Free | Built into macOS |
-| **Source code** | GPL-3.0 [¹](#notes) | GPL-3.0 | MIT | Closed | MIT | Closed | Closed | Closed | Not published |
-| **Get it from** | Mac App Store, TestFlight | Website, Homebrew | GitHub, Homebrew | App Store, Setapp | Website | App Store | App Store | App Store | Terminal |
-| **macOS** | 27+ (6), 10.13+ (5) [²](#notes) | 14+ | 10.13+ | 26+ | 11+ | 15.6+ | 15+ | 12+ | Any |
-| **Timed sessions** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (seconds) |
-| **Until a clock time** | ✓ | ✓ | – | Via Shortcuts | – | – | – | – | – |
-| **While an app runs, a file downloads** | ✓ both | App ✓, download ✓ | – | – | – | – | – | – | Process ✓ |
-| **Automatic triggers** | ✓ 25 kinds of condition | ✓ About 20 | External display only | Via Shortcuts | – | – | After wake | – | – |
-| **Combine conditions** | ✓ All / any / none, nested, with priorities | ✓ Any / all, in groups | – | Via Shortcuts | – | – | – | – | – |
-| **Closed lid, no external display** | ✓ Built in [³](#notes) | ✓ Needs admin password or helper | – | – | – | – | ✓ (method not published) | – | – |
-| **Scripting** | AppleScript, links, Shortcuts, signals, your own scripts | CLI, links, Shortcuts, MCP, hooks | Links | Links, Shortcuts, CLI | – | Shortcuts | AppleScript, Shortcuts, CLI | – | It is a command |
-| **AI coding agents** | ✓ Hooks for Claude Code, Cursor, Codex | ✓ Built in | – | – | – | – | – | – | Wrap a command |
-| **Ends before the battery runs flat** | ✓ | ✓ | ✓ | Stops on battery | – | – | – | ✓ | – |
-| **Ends if the Mac gets too hot** | ✓ | ✓ (lid closed) | – | – | – | – | – | – | – |
-| **What's keeping my Mac awake?** | ✓ Awake Check | ✓ Activity pane | – | – | – | – | – | – | – |
-| **Keeps drives awake** | ✓ Several drives | ✓ One folder | – | – | – | – | – | – | `-m` (disk idle) |
-| **Languages** | English (6 beta), 10 (5) | 15 | 22 | Not stated | 12+ | Not stated | 27 | Not stated | – |
+Two short tables: the best-known alternatives first, then other keep-awake menu bar apps. Amphetamine is the first column in both.
+✓ built in. – not offered, or not documented by the maker. Numbers in brackets point to the [notes](#notes) below the tables.
 
-✓ built in. – not offered, or not documented by the maker.
+### Amphetamine and the best-known alternatives
+
+| | **Amphetamine** | Keepresso | KeepingYouAwake | Lungo | `caffeinate` |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| **Price** | **Free** | Free | Free | $4 | Built in |
+| **Source code** | GPL-3.0 [1] | GPL-3.0 | MIT | Closed | – |
+| **macOS** | 27+ [2] | 14+ | 10.13+ | 26+ | Any |
+| **Timed sessions** | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Until a clock time** | ✓ | ✓ | – | Shortcuts | – |
+| **While an app runs** | ✓ | ✓ | – | – | ✓ |
+| **While a file downloads** | ✓ | ✓ | – | – | – |
+| **Automatic triggers** | ✓ 25 kinds | ✓ About 20 | Display only | Shortcuts | – |
+| **Combine conditions** | ✓ Nested | ✓ Groups | – | Shortcuts | – |
+| **Closed lid, no display** | ✓ [3] | ✓ Admin [4] | – | – | – |
+| **AI coding agents** | ✓ [5] | ✓ | – | – | – |
+| **AppleScript** | ✓ | – | – | – | – |
+| **Shortcuts** | ✓ | ✓ | – | ✓ | – |
+| **Links (URL scheme)** | ✓ | ✓ | ✓ | ✓ | – |
+| **Command line** | Links [6] | ✓ | Links [6] | ✓ | ✓ |
+| **Battery limit** | ✓ | ✓ | ✓ | Off on battery | – |
+| **Heat limit** | ✓ | Lid closed | – | – | – |
+| **What keeps it awake** | ✓ | ✓ | – | – | – |
+| **Keeps drives awake** | ✓ | ✓ | – | – | – |
+| **Help in the app** | ✓ [7] | Setup guides | – | – | man page |
+| **Languages** | English [8] | 15 | 22 | – | – |
+
+### Amphetamine and other keep-awake apps
+
+| | **Amphetamine** | Caffeine | Theine | Caffeinated | Jolt of Caffeine |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| **Price** | **Free** | Free | $8.99 | $3.99 | Free |
+| **Source code** | GPL-3.0 [1] | MIT | Closed | Closed | Closed |
+| **macOS** | 27+ [2] | 11+ | 15.6+ | 15+ | 12+ |
+| **Timed sessions** | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Until a clock time** | ✓ | – | – | – | – |
+| **Automatic triggers** | ✓ 25 kinds | – | – | After wake | – |
+| **Closed lid, no display** | ✓ [3] | – | – | ✓ [9] | – |
+| **AppleScript** | ✓ | – | – | ✓ | – |
+| **Shortcuts** | ✓ | – | ✓ | ✓ | – |
+| **Command line** | Links [6] | – | – | ✓ | – |
+| **Battery limit** | ✓ | – | – | – | ✓ |
+| **Languages** | English [8] | 12+ | – | 27 | – |
+
+Where to get them: Amphetamine from the [Mac App Store](https://apps.apple.com/app/id937984704) (version 5) or
+[TestFlight](https://testflight.apple.com/join/rDcVRnge) (version 6 beta); Keepresso from its website or Homebrew; KeepingYouAwake from
+GitHub or Homebrew; Lungo from the App Store or Setapp; Caffeine from its website; Theine, Caffeinated and Jolt of Caffeine from the App
+Store; `caffeinate` is already on every Mac.
 
 #### Notes
 
 1. Amphetamine 6 is licensed under the GPL, version 3 or later. Its source code will be published when the beta ends. Amphetamine 5,
    the current Mac App Store version, is closed source.
 2. **Amphetamine 6** is a ground-up rebuild for macOS 27, in [beta on TestFlight](https://testflight.apple.com/join/rDcVRnge).
-   **Amphetamine 5** (version 5.3.2) is on the [Mac App Store](https://apps.apple.com/app/id937984704) for macOS 10.13 and later. The rest
-   of this page describes Amphetamine 6 unless it says otherwise; Amphetamine 5 already has triggers, closed-display mode, Drive Alive and
-   AppleScript.
+   **Amphetamine 5** (version 5.3.2) is on the [Mac App Store](https://apps.apple.com/app/id937984704) for macOS 10.13 and later, and
+   already has triggers, closed-display mode, Drive Alive and AppleScript. The rest of this page describes Amphetamine 6.
 3. Closed-Display Mode works on battery and on power, with no password and no helper, inside the App Store's sandbox. The optional
    [PowerProtect](README.md#powerprotect-for-amphetamine-6-) extension adds a safety net for the moment a MacBook is plugged in with its
    lid already closed.
+4. Keepresso changes the whole Mac's power settings, so it asks for an administrator password each time, or once to install a helper.
+5. Ready-made hooks for Claude Code, Cursor and Codex, and a signal any other tool can use. See [AI agents](#built-for-automation-and-ai-agents).
+6. Through its links from a terminal or a script, for example `open -g "amphetamine://start?minutes=60"`. Amphetamine also takes AppleScript
+   commands through `osascript`.
+7. A Help window with more than 40 questions answered, a help button on every trigger condition, and a live check of what is keeping
+   the Mac awake. See [Help built in](#help-built-in). Keepresso has guided setup screens in the app and help pages on its website; KeepingYouAwake
+   and Lungo have a README or an FAQ page on the web.
+8. The Amphetamine 6 beta is in English for now; translations are on the way. Amphetamine 5 has 10 languages.
+9. Caffeinated doesn't publish how its closed-lid option works, or whether it needs a charger or a display.
 
 ## Why Amphetamine
 
@@ -114,6 +151,15 @@ inside the App Store's sandbox, on battery or on power, with its own battery lim
 Amphetamine ends a session before the battery runs flat (it asks first, and ends on its own if you're away), ends it at once if the Mac
 gets too hot, and can stand down in Low Power Mode. A safety end is always announced and never runs a sleep or lock action you didn't
 expect.
+
+### Help built in
+
+When something doesn't work the way you expect, the answer is in the app, not on a forum. Amphetamine's Help window (Help in the menu)
+answers more than 40 questions in plain words, from "Why did my session end by itself?" to closed-lid mode and scripting, and most answers have a
+button that takes you straight to the right setting. Every trigger condition has its own help button that says what it watches and how.
+**What's Keeping My Mac Awake?** shows, live, which apps are holding your Mac awake (and whether Amphetamine is one of them), with a Copy
+Report button for a bug report. And a Logs page shows what Amphetamine did, if you want to dig deeper. It all works offline, and it is
+updated with every release.
 
 ### And the rest
 
