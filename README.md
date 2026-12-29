@@ -13,7 +13,7 @@
 &nbsp;&nbsp;
 <a href="https://apps.apple.com/app/id937984704"><img src="assets/get-appstore.svg" width="280" alt="Amphetamine 5, for earlier macOS. Download on the Mac App Store. The current version on the Mac App Store."></a>
 <br>
-<a href="../../releases/download/powerprotect-v3.0.0-beta.3/Install-PowerProtect.pkg"><img src="assets/powerprotect-6.svg" width="280" alt="PowerProtect for Amphetamine 6, optional, for Closed-Display Mode, beta. Download."></a>
+<a href="../../releases/download/powerprotect-v3.0.1-beta.4/Install-PowerProtect.pkg"><img src="assets/powerprotect-6.svg" width="280" alt="PowerProtect for Amphetamine 6, optional, for Closed-Display Mode, beta. Download."></a>
 &nbsp;&nbsp;
 <a href="https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg"><img src="assets/powerprotect-5.svg" width="280" alt="PowerProtect for Amphetamine 5.x, optional, for Closed-Display Mode. Download."></a>
 
@@ -159,7 +159,7 @@ PowerProtect is an optional installer for **Closed-Display Mode**. Without it, a
 
 | If you use | Download |
 |---|---|
-| **Amphetamine 6** on macOS 27 or later | [**PowerProtect for Amphetamine 6 (beta)**](../../releases/download/powerprotect-v3.0.0-beta.3/Install-PowerProtect.pkg) · [release notes](../../releases/tag/powerprotect-v3.0.0-beta.3) |
+| **Amphetamine 6** on macOS 27 or later | [**PowerProtect for Amphetamine 6 (beta)**](../../releases/download/powerprotect-v3.0.1-beta.4/Install-PowerProtect.pkg) · [release notes](../../releases/tag/powerprotect-v3.0.1-beta.4) |
 | **Amphetamine 5** on an earlier macOS | [**PowerProtect for Amphetamine 5.x**](https://github.com/x74353/Amphetamine-Power-Protect/raw/main/DMG/Power%20Protect%20for%20Amphetamine.dmg) · [install guide](https://x74353.github.io/Amphetamine-Power-Protect/) |
 
 ### How to install the Amphetamine 6 version
@@ -170,7 +170,7 @@ PowerProtect is an optional installer for **Closed-Display Mode**. Without it, a
 
 Amphetamine tells you in **Settings → Extensions** when a newer PowerProtect matters for your Mac: "Update needed" only where the one you have stops working on your macOS, and a quiet "Update available" otherwise. Nothing is forced and nothing is checked online.
 
-It runs as an administrator, so skim the [release notes](../../releases/tag/powerprotect-v3.0.0-beta.3) first: they say exactly what it installs and how to remove it.
+It runs as an administrator, so skim the [release notes](../../releases/tag/powerprotect-v3.0.1-beta.4) first: they say exactly what it installs and how to remove it.
 
 ## Amphetamine 5.x and PowerProtect for Amphetamine 5.x 🕰
 
