@@ -33,14 +33,14 @@ Amphetamine stops your Mac from sleeping when you don't want it to: for a durati
 
 | | |
 |:--|:--|
-| ⏱&nbsp; **Sessions** | As long as you say: a set time, until a clock time, while an app runs, while a file downloads, or until you end it. |
-| ⚡&nbsp; **Triggers** | Start and end sessions by themselves, by Wi-Fi, power, time, apps, drives, meetings and [much more](#triggers-). |
-| 🛠&nbsp; **Scripting** | AppleScript, `amphetamine://` links, Shortcuts, scripts that run when a session starts or ends, and scripts that [feed your triggers](#input-scripts-let-a-script-feed-a-trigger). [Details below](#automation-). |
-| 🛡&nbsp; **Safety limits** | Ends a session before the battery runs flat or the Mac gets too hot, and can stand down in Low Power Mode. |
-| 💾&nbsp; **Drive Alive** | Helps keep external and network drives from sleeping during a session. |
-| ⌨️&nbsp; **Hot keys** | Start or end a session from the keyboard, in any app. |
-| 🔒&nbsp; **System Control** | Lock the screen and move the mouse while you're away. |
-| 🧩&nbsp; **Extensions** | Optional add-ons: [PowerProtect](#powerprotect-for-amphetamine-6-) for Closed-Display Mode, and Hookaffeine for your own scripts. |
+| ⏱&nbsp;&nbsp;**Sessions** | As long as you say: a set time, until a clock time, while an app runs, while a file downloads, or until you end it. |
+| ⚡&nbsp;&nbsp;**Triggers** | Start and end sessions by themselves, by Wi-Fi, power, time, apps, drives, meetings and [much more](#triggers-). |
+| 🛠&nbsp;&nbsp;**Scripting** | AppleScript, `amphetamine://` links, Shortcuts, scripts that run when a session starts or ends, and scripts that [feed your triggers](#input-scripts-let-a-script-feed-a-trigger). [Details below](#automation-). |
+| 🛡&nbsp;&nbsp;**Safety&nbsp;limits** | Ends a session before the battery runs flat or the Mac gets too hot, and can stand down in Low Power Mode. |
+| 💾&nbsp;&nbsp;**Drive&nbsp;Alive** | Helps keep external and network drives from sleeping during a session. |
+| ⌨️&nbsp;&nbsp;**Hot&nbsp;keys** | Start or end a session from the keyboard, in any app. |
+| 🔒&nbsp;&nbsp;**System&nbsp;Control** | Lock the screen and move the mouse while you're away. |
+| 🧩&nbsp;&nbsp;**Extensions** | Optional add-ons: [PowerProtect](#powerprotect-for-amphetamine-6-) for Closed-Display Mode, and Hookaffeine for your own scripts. |
 
 Amphetamine is 100% free, with no ads, no in-app purchases, no accounts to sign up for and no tracking. It has always been, and will be, free for everyone. If it earns a place in your menu bar, you can [say thanks with a coffee](#say-thanks-).
 
