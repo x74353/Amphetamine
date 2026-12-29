@@ -11,10 +11,12 @@ below). Apps change; if something here is out of date, please [open an issue](..
 
 ## At a glance
 
-Two short tables: the best-known alternatives first, then other keep-awake menu bar apps. Amphetamine is the first column in both.
+The best-known alternatives first, then other keep-awake menu bar apps, in short tables by theme. Amphetamine is the first column in each.
 ✓ built in. – not offered, or not documented by the maker. Numbers in brackets point to the [notes](#notes) below the tables.
 
 ### Amphetamine and the best-known alternatives
+
+#### The basics
 
 | | **Amphetamine** | Keepresso | KeepingYouAwake | Lungo | `caffeinate` |
 |:--|:--:|:--:|:--:|:--:|:--:|
@@ -25,14 +27,24 @@ Two short tables: the best-known alternatives first, then other keep-awake menu 
 | **Until a clock time** | ✓ | ✓ | – | Shortcuts | – |
 | **While an app runs** | ✓ | ✓ | – | – | ✓ |
 | **While a file downloads** | ✓ | ✓ | – | – | – |
+
+#### Automatic and scripted
+
+| | **Amphetamine** | Keepresso | KeepingYouAwake | Lungo | `caffeinate` |
+|:--|:--:|:--:|:--:|:--:|:--:|
 | **Automatic triggers** | ✓ 25 kinds | ✓ About 20 | Display only | Shortcuts | – |
 | **Combine conditions** | ✓ Nested | ✓ Groups | – | Shortcuts | – |
-| **Closed lid, no display** | ✓ [3] | ✓ Admin [4] | – | – | – |
 | **AI coding agents** | ✓ [5] | ✓ | – | – | – |
 | **AppleScript** | ✓ | – | – | – | – |
 | **Shortcuts** | ✓ | ✓ | – | ✓ | – |
 | **Links (URL scheme)** | ✓ | ✓ | ✓ | ✓ | – |
 | **Command line** | Links [6] | ✓ | Links [6] | ✓ | ✓ |
+
+#### Closed lid, safety and extras
+
+| | **Amphetamine** | Keepresso | KeepingYouAwake | Lungo | `caffeinate` |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| **Closed lid, no display** | ✓ [3] | ✓ Admin [4] | – | – | – |
 | **Battery limit** | ✓ | ✓ | ✓ | Off on battery | – |
 | **Heat limit** | ✓ | Lid closed | – | – | – |
 | **What keeps it awake** | ✓ | ✓ | – | – | – |
@@ -42,6 +54,8 @@ Two short tables: the best-known alternatives first, then other keep-awake menu 
 
 ### Amphetamine and other keep-awake apps
 
+#### The basics
+
 | | **Amphetamine** | Caffeine | Theine | Caffeinated | Jolt of Caffeine |
 |:--|:--:|:--:|:--:|:--:|:--:|
 | **Price** | **Free** | Free | $8.99 | $3.99 | Free |
@@ -50,6 +64,11 @@ Two short tables: the best-known alternatives first, then other keep-awake menu 
 | **Timed sessions** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Until a clock time** | ✓ | – | – | – | – |
 | **Automatic triggers** | ✓ 25 kinds | – | – | After wake | – |
+
+#### Closed lid, scripting and safety
+
+| | **Amphetamine** | Caffeine | Theine | Caffeinated | Jolt of Caffeine |
+|:--|:--:|:--:|:--:|:--:|:--:|
 | **Closed lid, no display** | ✓ [3] | – | – | ✓ [9] | – |
 | **AppleScript** | ✓ | – | – | ✓ | – |
 | **Shortcuts** | ✓ | – | ✓ | ✓ | – |
